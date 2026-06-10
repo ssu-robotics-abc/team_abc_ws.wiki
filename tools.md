@@ -1,12 +1,16 @@
 [run.zip](https://github.com/user-attachments/files/28782075/run.zip)
 
-
 ## 최초 등록시
-압축 풀고
 
+1. 압축 풀고
 ```bash
 chmod +x  *
 ```
+
+2.tmux 설치
+```bash
+sudo apt install tmux
+``` 
 
 ## 실행 방법
 ```bash
