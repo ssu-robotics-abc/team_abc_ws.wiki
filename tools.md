@@ -1,4 +1,5 @@
-[run.zip](https://github.com/user-attachments/files/28781722/run.zip)
+[run.zip](https://github.com/user-attachments/files/28782075/run.zip)
+
 
 ## 최초 등록시
 압축 풀고
@@ -13,14 +14,13 @@ chmod +x  *
 ```
 
 ## 리로드 방법
+새로 생긴 터미널에서 나온 명령어 실행!
 ```bash
-cd ~/team_abc_ws
-colcon build
-cd -
-./broadcast abc 
+cd ~/team_abc_ws && colcon build && cd - && ./broadcast abc
 ```
 
 ## 종료 방법
+새로 생긴 터미널에서
 ```bash
 ./abc-exit
 ```
